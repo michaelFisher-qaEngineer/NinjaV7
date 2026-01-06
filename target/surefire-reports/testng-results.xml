@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="0" passed="0" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-05T15:56:00 PST" name="Suite" finished-at="2026-01-05T15:56:00 PST" duration-ms="0">
+    <groups>
+      <group name="datadriven">
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@4f6f416f]" name="testLogin" class="testCases.TC02_Login"/>
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@2d778add]" name="testLogin" class="testCases.TC02_Login"/>
+      </group> <!-- datadriven -->
+      <group name="regression">
+        <method signature="TC01_LaunchApplication.testLaunchApplication()[pri:0, instance:testCases.TC01_LaunchApplication@409c54f]" name="testLaunchApplication" class="testCases.TC01_LaunchApplication"/>
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@4f6f416f]" name="testLogin" class="testCases.TC02_Login"/>
+        <method signature="TC03_AddToCart.testAddToCart()[pri:0, instance:testCases.TC03_AddToCart@3e74829]" name="testAddToCart" class="testCases.TC03_AddToCart"/>
+        <method signature="TC04_CompletePurchase.testCompleteCheckout()[pri:0, instance:testCases.TC04_CompletePurchase@176b75f7]" name="testCompleteCheckout" class="testCases.TC04_CompletePurchase"/>
+        <method signature="TC05_AddToWishlist.testAddToWishlist()[pri:0, instance:testCases.TC05_AddToWishlist@48d61b48]" name="testAddToWishlist" class="testCases.TC05_AddToWishlist"/>
+        <method signature="TC06_AddAffiliate.enterAffiliateInfoAndVerify()[pri:0, instance:testCases.TC06_AddAffiliate@5965be2d]" name="enterAffiliateInfoAndVerify" class="testCases.TC06_AddAffiliate"/>
+        <method signature="TC01_LaunchApplication.testLaunchApplication()[pri:0, instance:testCases.TC01_LaunchApplication@63611043]" name="testLaunchApplication" class="testCases.TC01_LaunchApplication"/>
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@2d778add]" name="testLogin" class="testCases.TC02_Login"/>
+        <method signature="TC03_AddToCart.testAddToCart()[pri:0, instance:testCases.TC03_AddToCart@20ca951f]" name="testAddToCart" class="testCases.TC03_AddToCart"/>
+        <method signature="TC04_CompletePurchase.testCompleteCheckout()[pri:0, instance:testCases.TC04_CompletePurchase@54eb2b70]" name="testCompleteCheckout" class="testCases.TC04_CompletePurchase"/>
+        <method signature="TC05_AddToWishlist.testAddToWishlist()[pri:0, instance:testCases.TC05_AddToWishlist@74a6f9c1]" name="testAddToWishlist" class="testCases.TC05_AddToWishlist"/>
+        <method signature="TC06_AddAffiliate.enterAffiliateInfoAndVerify()[pri:0, instance:testCases.TC06_AddAffiliate@45a37759]" name="enterAffiliateInfoAndVerify" class="testCases.TC06_AddAffiliate"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="TC01_LaunchApplication.testLaunchApplication()[pri:0, instance:testCases.TC01_LaunchApplication@409c54f]" name="testLaunchApplication" class="testCases.TC01_LaunchApplication"/>
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@4f6f416f]" name="testLogin" class="testCases.TC02_Login"/>
+        <method signature="TC03_AddToCart.testAddToCart()[pri:0, instance:testCases.TC03_AddToCart@3e74829]" name="testAddToCart" class="testCases.TC03_AddToCart"/>
+        <method signature="TC04_CompletePurchase.testCompleteCheckout()[pri:0, instance:testCases.TC04_CompletePurchase@176b75f7]" name="testCompleteCheckout" class="testCases.TC04_CompletePurchase"/>
+        <method signature="TC01_LaunchApplication.testLaunchApplication()[pri:0, instance:testCases.TC01_LaunchApplication@63611043]" name="testLaunchApplication" class="testCases.TC01_LaunchApplication"/>
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@2d778add]" name="testLogin" class="testCases.TC02_Login"/>
+        <method signature="TC03_AddToCart.testAddToCart()[pri:0, instance:testCases.TC03_AddToCart@20ca951f]" name="testAddToCart" class="testCases.TC03_AddToCart"/>
+        <method signature="TC04_CompletePurchase.testCompleteCheckout()[pri:0, instance:testCases.TC04_CompletePurchase@54eb2b70]" name="testCompleteCheckout" class="testCases.TC04_CompletePurchase"/>
+      </group> <!-- sanity -->
+      <group name="login">
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@4f6f416f]" name="testLogin" class="testCases.TC02_Login"/>
+        <method signature="TC02_Login.testLogin(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC02_Login@2d778add]" name="testLogin" class="testCases.TC02_Login"/>
+      </group> <!-- login -->
+    </groups>
+  </suite> <!-- Suite -->
+</testng-results>
